@@ -1,0 +1,44 @@
+{
+  "posts": [
+    {
+      "id": "space X",
+      "title": "スペースX",
+      "content": "イーロン・マスクが2002年に創設しました",
+      "createdAt": "2023/11"
+    },
+    {
+      "id": "react.js",
+      "title": "react.jsを勉強",
+      "content": "shincodeの動画で学習",
+      "createdAt": "2023/11"
+    },
+    {
+      "id": "Vue.js",
+      "title": "Vue.jsを勉強",
+      "content": "shincodeの動画で学習",
+      "createdAt": "2023/11"
+    },
+    {
+      "id": "Supabase",
+      "title": "Supabaseを勉強",
+      "content": "shincodeの動画で学習",
+      "createdAt": "2023/11"
+    },
+    {
+      "createdAt": "2023-11-16T04:21:43.452Z",
+      "id": "H7ofCqf"
+    },
+    {
+      "id": "s",
+      "title": "h",
+      "content": "t",
+      "createdAt": "2023-11-16T04:56:52.910Z"
+    },
+    {
+      "id": "hahs",
+      "title": "てすと",
+      "content": "テスト",
+      "createdAt": "2023-11-16T04:59:40.106Z"
+    }
+  ]
+}

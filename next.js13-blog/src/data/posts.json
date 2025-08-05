@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "id": "elon",
+      "title": "イーロン・マスク",
+      "content": "ほにゃらら2",
+      "createdAt": "2023/9/6"
+    },
+    {
+      "id": "horie",
+      "title": "ホリエモン",
+      "content": "ほにゃらら３",
+      "createdAt": "2023/9/6"
+    },
+    {
+      "id": "nextjs12",
+      "title": "test",
+      "content": "test",
+      "createAt": "2023-09-06T10:19:09.176Z"
+    },
+    {
+      "id": "test",
+      "title": "test2",
+      "content": "test",
+      "createAt": "2023-09-06T10:30:19.980Z"
+    }
+  ]
+}
